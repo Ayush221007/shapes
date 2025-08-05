@@ -1,0 +1,53 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    height:100%;
+    width:100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.square{
+    height: 200px;
+    width: 200px;
+    margin-left: 10px;
+    margin-top: 10px;
+    border: 1px solid black;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+#square:hover{
+
+    background-color: blue;
+}
+h1{
+    font-weight: lighter;
+}
+#circle{
+    border-radius: 50%;
+}
+#circle:hover{
+    background-color: rgb(206, 253, 20);
+
+}
+#diamond{
+    rotate: 45deg;
+    margin-top: 50px;
+    height: 140px;
+    width: 140px;
+    translate: 30px;
+}
+#diamond:hover{
+    background-color:green;
+}
+#diamond h1{
+    rotate: -45deg;
+}
